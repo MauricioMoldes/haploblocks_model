@@ -1,0 +1,5 @@
+CONFIG = {
+    "learning_rate": 1e-3,
+    "batch_size": 32,
+    "epochs": 10
+}
